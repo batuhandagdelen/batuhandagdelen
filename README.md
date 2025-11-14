@@ -1,5 +1,4 @@
-
-                                                                                               Hi 👋, I'm Batuhan
+Hi 👋, I'm Batuhan
 
 # 💫 About Me:
 🔭 I graduated from civil engineering and am currently working in the software field. <br>🌱 I’m currently learning new things in the field of software<br>📫 How to reach me dagdelenbatuhan98@gmail.com
